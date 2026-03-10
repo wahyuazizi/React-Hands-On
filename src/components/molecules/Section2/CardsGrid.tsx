@@ -5,7 +5,7 @@ import CardTime from './../../atoms/Section2/CardTime';
 
 export default function Cards(){
   return(
-    <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+    <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
       <CardSalary/>
       <CardInsurance/>
       <CardTime/>

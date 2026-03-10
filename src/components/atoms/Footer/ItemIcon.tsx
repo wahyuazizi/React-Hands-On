@@ -2,6 +2,6 @@
 
 export default function ItemLink(){
   return (
-      <i className="fa-solid fa-circle-question"></i>
+      <a href="#"><i className="fa-solid fa-circle-question"></i></a>
   )
 }
