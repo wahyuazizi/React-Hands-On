@@ -1,13 +1,15 @@
 
 import './App.css'
-import HeroSection from './components/page/HeroSection';
+import HeaderNav from './components/page/HeaderNav';
+import Content from './components/page/Content';
 
 
 function App() {
 
   return (
     <>
-      <HeroSection/>
+      <HeaderNav/>
+      <Content/>
     </>
   )
 }

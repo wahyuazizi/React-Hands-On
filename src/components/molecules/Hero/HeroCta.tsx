@@ -1,5 +1,6 @@
-import BtnCareer from '../atoms/Hero/BtnCareer';
-import BtnCta from '../atoms/Hero/BtnCta';
+
+import BtnCareer from './../../atoms/Hero/BtnCareer';
+import BtnCta from './../../atoms/Hero/BtnCta';
 
 
 export default function HeroCta() {

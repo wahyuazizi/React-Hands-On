@@ -1,0 +1,11 @@
+
+import Section1 from '../organisms/Section1';
+
+export default function PageSection1(){
+  return(
+    <section className="w-full h-screen flex flex-col justify-center gap-6">
+      <Section1/>
+    </section>
+
+  )
+}
