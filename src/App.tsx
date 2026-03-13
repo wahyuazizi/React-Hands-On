@@ -1,20 +1,18 @@
 
 import './App.css'
-import Badge from './components/atoms/Badge';
-import Box from './components/atoms/Box';
-import Button from './components/atoms/Button';
+// import Counter from './components/pages/Counter';
+// import Child from './components/pages/Child';
+// import TodoList from './components/pages/TodoList';
+import TodoForm from './components/pages/TodoForm';
 
 
 function App() {
 
   return (
     <>
-      <Badge/>
-      <Box/>
-      <Button/>
-      <div className="flex h-screen items-center justify-center bg-amber-400">
-        <h1 className="font-bold text-white">AYoo</h1>
-      </div>
+      {/* <Counter/> */}
+      {/* <Child name="Wahyu" statusValue={"Hooman"} memberValue={String(true)}/> */}
+      <TodoForm/>
     </>
   )
 }
