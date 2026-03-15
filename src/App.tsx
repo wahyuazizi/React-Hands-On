@@ -1,18 +1,20 @@
 
 import './App.css'
-// import Counter from './components/pages/Counter';
-// import Child from './components/pages/Child';
-// import TodoList from './components/pages/TodoList';
-import TodoForm from './components/pages/TodoForm';
+import Child from './components/pages/Child';
+import ParentCounter from './components/pages/event-callback/ParentCounter';
 
 
 function App() {
 
+  function handleClick(nama:string) {
+    alert(`Button diclick ${nama}`)
+  }
+
   return (
     <>
-      {/* <Counter/> */}
-      {/* <Child name="Wahyu" statusValue={"Hooman"} memberValue={String(true)}/> */}
-      <TodoForm/>
+      <Child onButtonClick={handleClick}/>
+      <h1 className="text-2xl font-bold">Counter</h1>
+      <ParentCounter/>
     </>
   )
 }
