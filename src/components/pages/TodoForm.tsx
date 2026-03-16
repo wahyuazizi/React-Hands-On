@@ -43,6 +43,12 @@ export default function TodoForm(){
         >
           Add
         </button>
+        <button 
+        className="bg-orange-600 text-white font-medium p-4 rounded-2xl hover:bg-orange-500 active:bg-blue-200 active:text-orange-700"
+        onClick={handleAddTodo}
+        >
+          Cancel
+        </button>
       </div>
         <TodoList todos={todos}/>
     </>

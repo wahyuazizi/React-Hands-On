@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import MemoExample from './MemoExample';
 
 export default function LifeCycle(){
 
@@ -33,6 +34,8 @@ export default function LifeCycle(){
       <button 
         onClick={()=>setRenderCount(renderCount + 1)} 
         className="p-4 bg-violet-600 text-white rounded-2xl hover:bg-violet-800">+</button>
+    
+      <MemoExample/>
     </>
   )
 }
