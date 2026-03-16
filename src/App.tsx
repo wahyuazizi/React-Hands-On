@@ -1,7 +1,7 @@
 import "./App.css";
 // import LifeCycle from "./components/pages/LifeCycle";
 // import { useState } from 'react';
-import TodoForm from "./components/pages/todolist/TodoForm"
+import FormFeed from "./components/pages/todolist/FormFeed"
 
 function App() {
 
@@ -16,7 +16,7 @@ function App() {
 
       {showChild && <LifeCycle />} */}
 
-      <TodoForm/>
+      <FormFeed/>
       
     </>
   );
